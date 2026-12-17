@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gayathri M — Computer Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero-section" id="home">
+    <div class="top-utility-strip">
+      <div class="container utility-inner">
+        <a href="#home" class="brand-mark">
+          <span class="brand-globe" aria-hidden="true">GM</span>
+          <span class="brand-text">
+            <strong>GAYATHRI M</strong>
+            <small>M.Sc. Computer Science</small>
+          </span>
+        </a>
+        <div class="utility-actions">
+          <a href="tel:+917550143620" class="utility-link">+91 7550143620</a>
+          <a href="mailto:gayathrimathiyalagan5@gmail.com" class="utility-link">gayathrimathiyalagan5@gmail.com</a>
+          <button type="button" class="mini-action-btn" id="copyEmailBtn">Copy Email</button>
+          <button type="button" class="mini-action-btn" id="printResumeBtn">Print / PDF</button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav glass-nav" aria-label="Primary Navigation">
+      <div class="container nav-list">
+        <a href="#home" class="nav-item active"><span>HOME</span><small>Profile Overview</small></a>
+        <a href="#about" class="nav-item"><span>ABOUT</span><small>Career &amp; Education</small></a>
+        <a href="#highlights" class="nav-item"><span>HIGHLIGHTS</span><small>Skills &amp; Work</small></a>
+        <a href="#project" class="nav-item"><span>PROJECT</span><small>Bank Locker App</small></a>
+        <a href="#skills-grid" class="nav-item"><span>SKILLS</span><small>Technical &amp; Certs</small></a>
+        <a href="#contact" class="nav-item"><span>CONTACT</span><small>Get In Touch</small></a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <h1 class="hero-title">GAYATHRI M</h1>
+      <p class="hero-subtitle">M.Sc. Computer Science Student &bull; Python, SQL, HTML, CSS &amp; JavaScript</p>
+      <a href="#contact" class="pill-btn">CONTACT ME</a>
+
+      <div class="metrics-strip" id="metricsStrip">
+        <div class="metric-box">
+          <strong class="count-num" data-target="84.57" data-decimals="2" data-suffix="%">0%</strong>
+          <span>B.Sc. CS Score</span>
+        </div>
+        <div class="metric-box">
+          <strong class="count-num" data-target="91.8" data-decimals="1" data-suffix="%">0%</strong>
+          <span>SSLC Score</span>
+        </div>
+        <div class="metric-box">
+          <strong class="count-num" data-target="45" data-decimals="0" data-suffix=" WPM">0 WPM</strong>
+          <span>Typewriting Speed</span>
+        </div>
+        <div class="metric-box">
+          <strong class="count-num" data-target="5" data-decimals="0" data-prefix="Level ">Level 0</strong>
+          <span>Abacus Certification</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="overlap-strip-wrap" id="highlights">
+    <div class="container">
+      <div class="five-card-grid" id="fiveCardGrid"></div>
+      <p class="active-card-caption" id="activeCardCaption"></p>
+    </div>
+  </section>
+
+  <section class="pillars-section" id="about">
+    <div class="container">
+      <h2 class="section-heading-center">Academic &amp; Career Profile</h2>
+
+      <div class="pillar-tabs" role="tablist" id="pillarTabs"></div>
+
+      <div class="pillar-split">
+        <div class="layered-stack" aria-hidden="true">
+          <div class="stack-back"></div>
+          <div class="stack-mid"></div>
+          <div class="stack-front">
+            <div class="stack-badge">M.Sc. CS &bull; B.Sc. CS (84.57%)</div>
+            <p class="stack-quote">Shrimati Indira Gandhi College, Tiruchirappalli (Bharathidasan University)</p>
+          </div>
+        </div>
+
+        <div class="pillar-copy">
+          <h3 id="pillarHeading"></h3>
+          <p id="pillarDescription"></p>
+          <div class="timeline-grid" id="educationTimeline"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="split-feature-section" id="project">
+    <div class="container split-feature-grid">
+      <div class="left-statement">
+        <h2>Project &amp;<br />Milestones<br />Overview.</h2>
+        <p class="statement-copy" id="objectiveCopy"></p>
+        <div class="profile-links">
+          <a id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span>&bull;</span>
+          <a id="githubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+
+        <div class="showcase-photo-card">
+          <img
+            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80"
+            alt="Laptop showing code editor for web application development"
+            loading="lazy"
+          />
+          <div class="showcase-photo-caption">
+            <span>Automated Bank Locker System</span>
+            <small>Hover to zoom &amp; inspect</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-feature-cards" id="featuredCardsGrid"></div>
+    </div>
+  </section>
+
+  <section class="navy-matrix-section" id="skills-grid">
+    <div class="container">
+      <div class="navy-layout">
+        <div class="navy-intro">
+          <h2>Skills, Work<br />&amp; Credentials.</h2>
+          <p>Hover or click any card to flip for extra details. Filter by category below.</p>
+          <div class="filter-pills" id="filterPills" role="group" aria-label="Filter Credentials">
+            <button type="button" class="filter-pill active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="skills">Skills</button>
+            <button type="button" class="filter-pill" data-filter="project">Project &amp; Edu</button>
+            <button type="button" class="filter-pill" data-filter="certs">Certifications</button>
+          </div>
+        </div>
+
+        <div class="outlined-cards-grid" id="outlinedCardsGrid"></div>
+      </div>
+
+      <div class="contact-panel" id="contact">
+        <div class="contact-info">
+          <h3>Connect With Gayathri M</h3>
+          <p id="contactMeta"></p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="senderName" name="name" placeholder="Your Name" required />
+          <input type="email" id="senderEmail" name="email" placeholder="Your Email" required />
+          <input type="text" id="senderMessage" name="message" placeholder="Your Message" required />
+          <button type="submit" class="pill-btn solid-blue">SEND</button>
+        </form>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Gayathri M &bull; Pattukkottai, Tamil Nadu</span>
+      <div class="footer-links">
+        <a id="footerLinkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a id="footerGithub" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:gayathrimathiyalagan5@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
